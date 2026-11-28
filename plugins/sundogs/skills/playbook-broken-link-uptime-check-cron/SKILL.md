@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare Workers + Wrangler 4, October 2026"
 ---
 
-> From the Sundogs playbook `broken-link-uptime-check-cron` (verified on Cloudflare Workers + Wrangler 4, October 2026). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `health`, `seo`, `links`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `broken-link-uptime-check-cron` (verified on Cloudflare® Workers + Wrangler 4, October 2026). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `health`, `seo`, `links`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Check your site for downtime and broken links on a schedule
 

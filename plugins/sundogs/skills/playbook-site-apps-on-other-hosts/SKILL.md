@@ -7,7 +7,7 @@ metadata:
   verified_on: "Wix and Ghost help pages checked 2026-11-02; Cloudflare Workers limits (daily requests, error 1027, fail open and closed) and routes docs checked 2026-11-22; the own-server conditions from the install guide (core 0.31.1)"
 ---
 
-> From the Sundogs playbook `site-apps-on-other-hosts` (verified on Wix and Ghost help pages checked 2026-11-02; Cloudflare Workers limits (daily requests, error 1027, fail open and closed) and routes docs checked 2026-11-22; the own-server conditions from the install guide (core 0.31.1)). Follow it for the user's stack.
+> From the Sundogs playbook `site-apps-on-other-hosts` (verified on Wix and Ghost help pages checked 2026-11-02; Cloudflare® Workers limits (daily requests, error 1027, fail open and closed) and routes docs checked 2026-11-22; the own-server conditions from the install guide (core 0.31.1)). Follow it for the user's stack.
 
 # Can I use these apps on WordPress, Webflow, Shopify, Squarespace or Wix?
 

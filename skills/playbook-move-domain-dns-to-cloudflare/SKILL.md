@@ -7,7 +7,7 @@ metadata:
   verified_on: "Cloudflare full setup docs; GoDaddy, Namecheap, Squarespace and Porkbun help pages checked 2026-11-02"
 ---
 
-> From the Sundogs playbook `move-domain-dns-to-cloudflare` (verified on Cloudflare full setup docs; GoDaddy, Namecheap, Squarespace and Porkbun help pages checked 2026-11-02). Follow it for the user's stack.
+> From the Sundogs playbook `move-domain-dns-to-cloudflare` (verified on Cloudflare® full setup docs; GoDaddy, Namecheap, Squarespace and Porkbun help pages checked 2026-11-02). Follow it for the user's stack.
 
 # Move your domain's DNS to Cloudflare
 

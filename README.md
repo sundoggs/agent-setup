@@ -15,7 +15,7 @@ This repository connects AI coding agents to the Sundogs registry (https://sundo
 /plugin install sundogs@sundogs
 ```
 
-Then run `/mcp`, pick `sundogs` and sign in with the browser. Start with `/sundogs:sundogs what my site needs`. New to Cloudflare, no site yet, or a site on another host? Start with `/sundogs:site-apps-getting-started` instead: a step-by-step setup that picks up where you left off. From a shell the same two steps are `claude plugin marketplace add sundoggs/agent-setup` and `claude plugin install sundogs@sundogs`.
+Then run `/mcp`, pick `sundogs` and sign in with the browser. Start with `/sundogs:sundogs what my site needs`. New to Cloudflare®, no site yet, or a site on another host? Start with `/sundogs:site-apps-getting-started` instead: a step-by-step setup that picks up where you left off. From a shell the same two steps are `claude plugin marketplace add sundoggs/agent-setup` and `claude plugin install sundogs@sundogs`.
 
 **Codex**
 

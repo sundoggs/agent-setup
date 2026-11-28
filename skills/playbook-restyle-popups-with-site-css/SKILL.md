@@ -8,7 +8,7 @@ metadata:
 ---
 
 > From the Sundogs playbook `restyle-popups-with-site-css` (verified on Popups app styling hooks as shipped in site-apps 0.11, GitHub license pages checked 2026-10-31). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `popups`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> A ready-made app also covers this (app id: `popups`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Give your popups a new look with your site's own CSS
 
@@ -174,7 +174,7 @@ Whether a given component from these is accessible and free of outside requests 
 
 ## Or let the app do it
 
-Popups already looks native by default: it uses the site's fonts, picks its accent from the site's theme color or the brand color in the admin, adapts to light and dark, and takes the site's own button classes. This playbook is for the step beyond that. The app's JSON endpoint and admin handle content, targeting and timing; the CSS stays in your repo, where an update can't overwrite it. A later version of this idea is planned for the other apps' widgets (forms, reviews, funnels).
+Popups already looks native by default: it uses the site's fonts, picks its accent from the site's theme color or the brand color in the admin, adapts to light and dark, and takes the site's own button classes. This playbook is for the step beyond that. The app's JSON endpoint and admin handle content, targeting and timing; the CSS stays in your repo, where an update can't overwrite it.
 
 ## Sources
 

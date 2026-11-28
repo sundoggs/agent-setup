@@ -7,8 +7,8 @@ metadata:
   verified_on: "Google recrawl and sitemaps docs, IndexNow documentation and FAQ, Cloudflare Crawler Hints and Workers Builds docs checked 2026-11-03"
 ---
 
-> From the Sundogs playbook `get-new-pages-indexed-faster-cloudflare` (verified on Google recrawl and sitemaps docs, IndexNow documentation and FAQ, Cloudflare Crawler Hints and Workers Builds docs checked 2026-11-03). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `seo`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `get-new-pages-indexed-faster-cloudflare` (verified on Google recrawl and sitemaps docs, IndexNow documentation and FAQ, Cloudflare® Crawler Hints and Workers Builds docs checked 2026-11-03). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `seo`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Get new pages indexed faster on a Cloudflare site
 

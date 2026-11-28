@@ -7,8 +7,8 @@ metadata:
   verified_on: "Next.js 16 static exports docs, Cloudflare Workers static assets and Next.js guides, Google product review, review snippet and spam policy docs, FTC Endorsement Guides FAQ checked 2026-11-03"
 ---
 
-> From the Sundogs playbook `vibecode-affiliate-site-nextjs` (verified on Next.js 16 static exports docs, Cloudflare Workers static assets and Next.js guides, Google product review, review snippet and spam policy docs, FTC Endorsement Guides FAQ checked 2026-11-03). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `links`, `seo`, `analytics`, `popups`, `forms`, `consent`, `health`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `vibecode-affiliate-site-nextjs` (verified on Next.js 16 static exports docs, Cloudflare® Workers static assets and Next.js guides, Google product review, review snippet and spam policy docs, FTC Endorsement Guides FAQ checked 2026-11-03). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `links`, `seo`, `analytics`, `popups`, `forms`, `consent`, `health`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # How to vibecode an affiliate site on Next.js
 

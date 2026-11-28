@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare Workers + Pages + Wrangler 4, Meta Graph API v26.0, October 2026"
 ---
 
-> From the Sundogs playbook `meta-conversions-api-worker` (verified on Cloudflare Workers + Pages + Wrangler 4, Meta Graph API v26.0, October 2026). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `tags`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `meta-conversions-api-worker` (verified on Cloudflare® Workers + Pages + Wrangler 4, Meta Graph API v26.0, October 2026). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `tags`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Send Meta Conversions API events from a Cloudflare Worker
 

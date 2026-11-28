@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare Pages redirects and serving docs, Workers static assets redirects and routing docs, Google redirects and site moves docs checked 2026-11-03"
 ---
 
-> From the Sundogs playbook `fix-404s-after-migrating-static-site` (verified on Cloudflare Pages redirects and serving docs, Workers static assets redirects and routing docs, Google redirects and site moves docs checked 2026-11-03). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `links`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `fix-404s-after-migrating-static-site` (verified on Cloudflare® Pages redirects and serving docs, Workers static assets redirects and routing docs, Google redirects and site moves docs checked 2026-11-03). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `links`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Fix 404s after migrating a static site to Cloudflare
 

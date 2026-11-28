@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare Workers + Pages + Wrangler 4, October 2026"
 ---
 
-> From the Sundogs playbook `ab-testing-workers-no-flicker` (verified on Cloudflare Workers + Pages + Wrangler 4, October 2026). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `popups`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `ab-testing-workers-no-flicker` (verified on Cloudflare® Workers + Pages + Wrangler 4, October 2026). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `popups`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # A/B test a page on Cloudflare Workers with no flicker
 

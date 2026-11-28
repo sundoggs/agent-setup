@@ -3,7 +3,7 @@
   "name": "gs.sundo/sundogs",
   "title": "Sundogs",
   "description": "The self-hosted MCP and control plane for your sites.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://sundo.gs",
   "repository": {
     "url": "https://github.com/sundoggs/agent-setup",

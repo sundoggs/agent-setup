@@ -8,9 +8,9 @@ metadata:
 ---
 
 > From the Sundogs playbook `start-a-site-on-cloudflare` (verified on create-cloudflare, Workers static assets, Workers Builds, workers.dev, custom domains and temporary accounts docs checked 2026-11-02). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `forms`, `health`, `analytics`, `consent`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> A ready-made app also covers this (app id: `forms`, `health`, `analytics`, `consent`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
-# Start a new website on Cloudflare
+# Start a new website on Cloudflare®
 
 The plan: a simple site live on a free `workers.dev` address within minutes, the app you need on it plus Site Health (the other free apps offered once it works), and your own domain later. Everything runs on the Cloudflare free plan.
 
@@ -123,7 +123,7 @@ The free apps are Forms (a forms inbox: contact form, spam filter, email notific
 
 1. Connect the store's MCP server if it isn't already. Install what the owner asked for (for a new site, usually Forms): `get_download` with the site's `workers.dev` address and `apps: ["forms"]` claims it on the way (the owner signs in once in the browser), and Site Health comes with every install. Test addresses are covered. Don't add Analytics or Cookie Consent unasked: once the first form works, offer them in one plain question.
 2. Unzip as `site-apps/` and follow `site-apps/INSTALL.md`. This site is "Workers, static, has a Wrangler config": step 4 → Workers. The database is created on deploy.
-3. Admin sign-in: for a new owner, the **passkey sign-in** (install guide 7a) avoids Cloudflare Zero Trust, whose setup asks for card details even on the free plan.
+3. Admin sign-in: **passkey sign-in** (install guide, step 7), the default: one setup link, no Cloudflare dashboard. Cloudflare Access (step 7a) is the upgrade for a team or many sites; its Zero Trust setup may ask for card details even on the free plan.
 4. Check: `curl -s https://my-site.<subdomain>.workers.dev/.well-known/site-apps.json` shows `"ok": true`.
 5. First win: put a contact form on the home page, send a test message, and show the owner it arrived in the admin inbox.
 

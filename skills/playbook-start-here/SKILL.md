@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare, GitHub and Claude Code docs checked 2026-11-02"
 ---
 
-> From the Sundogs playbook `start-here` (verified on Cloudflare, GitHub and Claude Code docs checked 2026-11-02). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `forms`, `health`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `start-here` (verified on Cloudflare®, GitHub and Claude Code docs checked 2026-11-02). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `forms`, `health`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Start here: which path is this site owner on?
 
@@ -20,7 +20,7 @@ The apps run inside the owner's own Cloudflare account, on a site hosted on **Cl
 - Ask one question at a time, in plain words. The owner may not know what DNS or a terminal is: the "ask" lines are written for them.
 - Never ask for a password, token or API key in the chat.
 - Don't change anything while you run this playbook. It only reads.
-- Write down the answers (the getting-started skill keeps them in `.site-apps/onboarding.md` in the project), so a new session doesn't ask again.
+- Write down the answers (the `site-apps-getting-started` skill keeps them in `.site-apps/onboarding.md` in the project), so a new session doesn't ask again.
 
 ## The seven questions
 
@@ -135,6 +135,8 @@ Good: "Your site is on Webflow. The apps don't work with Webflow sites. Today I 
 Good: "Your site runs on your own server at DigitalOcean and its DNS is already on Cloudflare. The apps can sit in front of it in your Cloudflare account: nothing changes on your server, and it's one command to undo. This setup is new (beta): it has been tested on a live server, but things may still break. Each request, including images and scripts, runs through that small Worker and counts toward the account's 100,000 requests a day on the Workers Free plan."
 
 Good: "You don't have a Cloudflare account yet. It's free and takes about 3 minutes; I'll walk you through it and tell you exactly what to click."
+
+Good: "Your admin will sign in with Face ID, Touch ID or Windows Hello. No Cloudflare dashboard needed. If a team will share it, Cloudflare Access is an upgrade later."
 
 Never: push a move to another host, say an app "works with" a host it doesn't, start a checkout before the site can run the app, or block the whole setup on the DNS wait.
 

@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare Netlify-to-Workers, Vercel-to-Workers and Netlify-to-Pages guides, Workers static assets redirects and headers, Netlify and Vercel environment variable docs, GitHub Pages docs checked 2026-11-02"
 ---
 
-> From the Sundogs playbook `move-static-site-to-cloudflare` (verified on Cloudflare Netlify-to-Workers, Vercel-to-Workers and Netlify-to-Pages guides, Workers static assets redirects and headers, Netlify and Vercel environment variable docs, GitHub Pages docs checked 2026-11-02). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `forms`, `links`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `move-static-site-to-cloudflare` (verified on Cloudflare® Netlify-to-Workers, Vercel-to-Workers and Netlify-to-Pages guides, Workers static assets redirects and headers, Netlify and Vercel environment variable docs, GitHub Pages docs checked 2026-11-02). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `forms`, `links`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Move a static site from Netlify, Vercel or GitHub Pages to Cloudflare
 

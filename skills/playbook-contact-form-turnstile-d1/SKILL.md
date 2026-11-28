@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare Pages + Wrangler 4, October 2026"
 ---
 
-> From the Sundogs playbook `contact-form-turnstile-d1` (verified on Cloudflare Pages + Wrangler 4, October 2026). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `forms`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `contact-form-turnstile-d1` (verified on Cloudflare® Pages + Wrangler 4, October 2026). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `forms`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Add a contact form with spam protection to a static site on Cloudflare
 

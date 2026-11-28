@@ -7,8 +7,8 @@ metadata:
   verified_on: "Cloudflare account, email verification, Wrangler login and API token docs checked 2026-11-02"
 ---
 
-> From the Sundogs playbook `create-cloudflare-account-connect-wrangler` (verified on Cloudflare account, email verification, Wrangler login and API token docs checked 2026-11-02). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `health`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `create-cloudflare-account-connect-wrangler` (verified on Cloudflare® account, email verification, Wrangler login and API token docs checked 2026-11-02). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `health`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Create a Cloudflare account and connect Wrangler
 
@@ -103,10 +103,8 @@ With a token: `curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" https://
 
 After install, the site's admin needs a sign-in. There are two ways:
 
-- **Cloudflare Access** (recommended for people comfortable with Cloudflare). Setting up Zero Trust the first time asks you to pick a plan **and enter payment details, even for the free plan**: Cloudflare says "this step is still needed but you will not be charged" ([Create a Zero Trust organization](https://developers.cloudflare.com/learning-paths/zero-trust-web-access/initial-setup/create-zero-trust-org/)).
-- **The admin's own passkey sign-in** (Face ID, Touch ID, Windows Hello or a security key). No Zero Trust setup and no card. The agent runs `node site-apps/admin-setup.mjs` and gives you a one-time setup link (install guide, step 7a).
-
-If you'd rather not enter card details, tell your agent to use the passkey sign-in.
+- **Passkey sign-in** (the default). Face ID, Touch ID, Windows Hello or a security key; no Cloudflare dashboard, no Zero Trust setup and no card. The agent runs `node site-apps/admin-setup.mjs` and gives you a one-time setup link (install guide, step 7).
+- **Cloudflare Access** (the upgrade for a team or many sites). Setting up Zero Trust the first time may ask you to pick a plan **and enter payment details, even for the free plan**: Cloudflare says "this step is still needed but you will not be charged" ([Create a Zero Trust organization](https://developers.cloudflare.com/learning-paths/zero-trust-web-access/initial-setup/create-zero-trust-org/)). Install guide, step 7a.
 
 ## When it fails
 

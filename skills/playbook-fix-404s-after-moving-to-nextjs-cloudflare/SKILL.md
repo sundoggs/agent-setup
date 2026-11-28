@@ -7,8 +7,8 @@ metadata:
   verified_on: "Next.js 16 redirects, proxy and not-found docs, OpenNext Cloudflare custom worker docs, Cloudflare Next.js guide and Workers Logs docs checked 2026-11-03"
 ---
 
-> From the Sundogs playbook `fix-404s-after-moving-to-nextjs-cloudflare` (verified on Next.js 16 redirects, proxy and not-found docs, OpenNext Cloudflare custom worker docs, Cloudflare Next.js guide and Workers Logs docs checked 2026-11-03). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `links`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `fix-404s-after-moving-to-nextjs-cloudflare` (verified on Next.js 16 redirects, proxy and not-found docs, OpenNext Cloudflare® custom worker docs, Cloudflare Next.js guide and Workers Logs docs checked 2026-11-03). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `links`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Fix 404s after moving a site to Next.js on Cloudflare (OpenNext)
 

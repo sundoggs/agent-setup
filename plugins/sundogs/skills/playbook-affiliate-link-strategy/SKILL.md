@@ -7,8 +7,8 @@ metadata:
   verified_on: "Google outbound-link and spam policies, FTC Endorsement Guides FAQ, Cloudflare Pages and Workers static assets redirects docs checked 2026-11-03"
 ---
 
-> From the Sundogs playbook `affiliate-link-strategy` (verified on Google outbound-link and spam policies, FTC Endorsement Guides FAQ, Cloudflare Pages and Workers static assets redirects docs checked 2026-11-03). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `links`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `affiliate-link-strategy` (verified on Google outbound-link and spam policies, FTC Endorsement Guides FAQ, Cloudflare® Pages and Workers static assets redirects docs checked 2026-11-03). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `links`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # An affiliate link strategy that survives program changes
 

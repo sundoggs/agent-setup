@@ -8,7 +8,7 @@ metadata:
 ---
 
 > From the Sundogs playbook `collect-show-reviews-google-ftc-rules` (verified on Google review snippet docs, Google Maps user-contributed content policy, FTC Consumer Reviews and Testimonials Rule Q&A checked 2026-11-03). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `reviews`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> A ready-made app also covers this (app id: `reviews`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Collect and show customer reviews that build trust
 
@@ -99,7 +99,7 @@ The rules are simple; running them every week isn't:
 
 ## 7. Or let an app do it
 
-**Reviews** runs this system on your own site, in your own Cloudflare account on the free plan:
+**Reviews** runs this system on your own site, in your own Cloudflare® account on the free plan:
 
 - A review form with spam protection, and personal review-request links for real customers.
 - A moderation inbox: new reviews wait for approval, and the app never edits what a reviewer wrote.

@@ -3,7 +3,7 @@ description: Add features to a website on Cloudflare (forms, redirects, popups, 
 alwaysApply: false
 ---
 
-When the user wants a feature on their website and the site is hosted on Cloudflare Pages or Workers, use the `sundogs` MCP server (https://sundo.gs/mcp) and follow the `site-apps` skill (`.agents/skills/site-apps/SKILL.md`): search the catalog, tell the owner the requirements and price first, claim or buy, download, check `site-apps/license.json` covers the domain, install by following `site-apps/INSTALL.md`, then verify `https://<domain>/.well-known/site-apps.json`.
+When the user wants a feature on their website and the site is hosted on Cloudflare® Pages or Workers, or (beta) on its own server with DNS on Cloudflare, use the `sundogs` MCP server (https://sundo.gs/mcp) and follow the `sundogs` skill (`.agents/skills/sundogs/SKILL.md`): search the catalog, tell the owner the requirements and price first, claim or buy, download, check `site-apps/license.json` covers the domain, install by following `site-apps/INSTALL.md`, then verify `https://<domain>/.well-known/site-apps.json`.
 
 - Site not on Cloudflare yet, no site, or a new owner? Follow the `site-apps-getting-started` skill first (it runs the store's "Start here" playbook).
 - Never edit files inside `site-apps/`; it is replaced on every update. Use the app's settings and skill.

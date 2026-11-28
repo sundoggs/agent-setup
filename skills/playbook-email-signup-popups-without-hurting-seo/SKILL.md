@@ -7,8 +7,8 @@ metadata:
   verified_on: "Google intrusive interstitials guidance, MDN dialog docs, Cloudflare Workers + Pages docs checked 2026-11-03"
 ---
 
-> From the Sundogs playbook `email-signup-popups-without-hurting-seo` (verified on Google intrusive interstitials guidance, MDN dialog docs, Cloudflare Workers + Pages docs checked 2026-11-03). Follow it for the user's stack.
-> A ready-made app also covers this (app id: `popups`, `forms`). If the user would rather not build it, the `site-apps` skill shows how to get it.
+> From the Sundogs playbook `email-signup-popups-without-hurting-seo` (verified on Google intrusive interstitials guidance, MDN dialog docs, Cloudflare® Workers + Pages docs checked 2026-11-03). Follow it for the user's stack.
+> A ready-made app also covers this (app id: `popups`, `forms`). If the user would rather not build it, the `sundogs` skill shows how to get it.
 
 # Email signup popups that grow your list without hurting SEO or accessibility
 

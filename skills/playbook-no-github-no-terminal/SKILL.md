@@ -7,7 +7,7 @@ metadata:
   verified_on: "Claude Code setup, Claude Code desktop and cloud sessions docs, Cloudflare temporary accounts and Drop changelog checked 2026-11-02"
 ---
 
-> From the Sundogs playbook `no-github-no-terminal` (verified on Claude Code setup, Claude Code desktop and cloud sessions docs, Cloudflare temporary accounts and Drop changelog checked 2026-11-02). Follow it for the user's stack.
+> From the Sundogs playbook `no-github-no-terminal` (verified on Claude Code setup, Claude Code desktop and cloud sessions docs, Cloudflare® temporary accounts and Drop changelog checked 2026-11-02). Follow it for the user's stack.
 
 # Install the apps without GitHub or a terminal
 
@@ -53,4 +53,4 @@ GitHub is optional for Options 1 and 3. The agent can create the site in a folde
 
 - **A hosted installer** (you click a button on our store, sign in to Cloudflare, and the apps install without any agent) isn't available: it would need your permission to act in your Cloudflare account for that session, which our current rules don't allow.
 - **Cloudflare Drop** (drag a folder into the browser) publishes static files only. The apps need a small Worker, so they don't run on a Drop site ([Cloudflare Drop changelog](https://developers.cloudflare.com/changelog/post/2026-07-08-cloudflare-drag-and-drop/)).
-- **Chat apps with connectors:** connecting the store to a chat app lets it browse apps and playbooks, but it still can't run the installer.
+- **Chat apps with connectors:** connecting the store to a chat app lets it browse, claim free apps, start a checkout and manage an installed site through its admin connection, but it can't run the installer.
