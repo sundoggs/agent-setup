@@ -12,6 +12,6 @@ Adds the Sundogs registry's MCP server (`sundogs`, https://sundo.gs/mcp, browser
 Install: `/plugin marketplace add sundoggs/agent-setup`, then `/plugin install sundogs@sundogs`.
 
 Headless or CI (no browser): create an API key with the "download" permission on your account page, then add a key-based server instead of signing in:
-`claude mcp add --transport http -s user sundogs https://sundo.gs/mcp --header "Authorization: Bearer $SITE_APPS_KEY"`
+`claude mcp add --transport http -s user sundogs https://sundo.gs/mcp --header "Authorization: Bearer YOUR_API_KEY"` (put your key in place of YOUR_API_KEY).
 Use the name `sundogs` (it replaces the browser sign-in entry: run `claude mcp remove sundogs -s user` first if you added that one); remove the header to go back to browser sign-in. Claude Code never falls back from a rejected header to the browser sign-in, so keep one entry, not both.
 Use a variable name that is not an Anthropic or cloud credential name: Claude Code reads those as empty in remote server headers.

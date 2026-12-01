@@ -80,8 +80,8 @@ export const EXPERIMENTS: Experiment[] = [
   },
 ];
 
-const BOT = /bot|crawl|spider|slurp|preview|monitor|curl|wget|headless/i;
-const COOKIE = "ab_vid";
+const BOT_WORDS = ["bot", "crawl", "spider", "slurp", "preview", "monitor", "curl", "wget", "headless"];
+const AB_COOKIE = "ab_vid";
 
 /** Edit this to match your consent tool. Return true when the visitor allowed analytics/testing. */
 function mayTest(cookies: Record<string, string>, env: AbEnv): boolean {
@@ -138,7 +138,7 @@ export async function applyExperiments(request: Request, response: Response, env
   if (!(response.headers.get("content-type") ?? "").includes("text/html")) return response;
 
   const ua = request.headers.get("user-agent") ?? "";
-  if (ua === "" || BOT.test(ua)) return response; // crawlers always see the original page
+  if (ua === "" || BOT_WORDS.some((w) => ua.toLowerCase().includes(w))) return response; // crawlers always see the original page
 
   const names = Object.keys(exp.variants);
   const cookies = parseCookies(request.headers.get("cookie"));
@@ -149,7 +149,7 @@ export async function applyExperiments(request: Request, response: Response, env
 
   if (!forcedName && !mayTest(cookies, env)) return response; // no consent: original page, no cookie, no log
 
-  let vid = cookies[COOKIE];
+  let vid = cookies[AB_COOKIE];
   const isNew = !vid || !/^[0-9a-f]{32}$/.test(vid);
   if (isNew) vid = randomHex(16);
   const variant = forcedName ?? names[await bucket(exp.id, vid!, names.length)]!;
@@ -167,7 +167,7 @@ export async function applyExperiments(request: Request, response: Response, env
   out.headers.append("Vary", "Cookie");
   if (!forcedName) {
     if (isNew) {
-      out.headers.append("Set-Cookie", `${COOKIE}=${vid}; Path=/; Max-Age=2592000; SameSite=Lax; Secure; HttpOnly`);
+      out.headers.append("Set-Cookie", `${AB_COOKIE}=${vid}; Path=/; Max-Age=2592000; SameSite=Lax; Secure; HttpOnly`);
     }
     record(env, ctx, exp.id, vid!, variant, "view");
   }
@@ -183,7 +183,7 @@ export async function handleConvert(request: Request, env: AbEnv, ctx: Waiter): 
 
   const exp = EXPERIMENTS.find((e) => e.id === url.searchParams.get("exp"));
   const goal = url.searchParams.get("goal") ?? "";
-  const vid = parseCookies(request.headers.get("cookie"))[COOKIE];
+  const vid = parseCookies(request.headers.get("cookie"))[AB_COOKIE];
   if (!exp || !/^[a-z0-9_-]{1,40}$/.test(goal) || goal === "view" || !vid || !/^[0-9a-f]{32}$/.test(vid)) {
     return new Response(null, { status: 204 });
   }

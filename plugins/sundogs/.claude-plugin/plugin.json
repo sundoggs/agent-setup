@@ -1,7 +1,7 @@
 {
   "name": "sundogs",
   "displayName": "Sundogs",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "The self-hosted MCP and control plane for your sites: connects your agent to the Sundogs store and ships the getting-started, install, update and playbook skills.",
   "author": {
     "name": "Sundogs",
@@ -19,7 +19,7 @@
     "redirects",
     "popups"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://sundo.gs/docs",
   "supportUrl": "https://sundo.gs/contact",
   "privacyPolicyUrl": "https://sundo.gs/legal/privacy",

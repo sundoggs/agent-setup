@@ -37,7 +37,7 @@ Source: [Claude Code cloud sessions](https://code.claude.com/docs/en/claude-code
 
 ## Option 3: Claude Code in a terminal
 
-If you're happy to paste one line into a terminal: `curl -fsSL https://claude.ai/install.sh | bash` on macOS or Linux, `irm https://claude.ai/install.ps1 | iex` in Windows PowerShell. Then open a terminal in the site's folder and type `claude`. Same plan requirement as Option 1. Other agents that run commands (Codex, Cursor's agent) also work with the store.
+If you're happy to paste one line into a terminal, install Claude Code with the one-line command for your computer from [Claude Code's setup page](https://code.claude.com/docs/en/setup). Then open a terminal in the site's folder and type `claude`. Same plan requirement as Option 1. Other agents that run commands (Codex, Cursor's agent) also work with the store.
 
 ## No GitHub? That's fine
 
