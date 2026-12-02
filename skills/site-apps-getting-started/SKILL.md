@@ -40,11 +40,11 @@ Use this shape:
 Updated: 2026-11-02
 
 ## Where things are
-- Site: none yet | https://example.com | https://my-site.<sub>.workers.dev
-- Host: Cloudflare Workers | Cloudflare Pages | Netlify | Webflow | ...
+- Site: none yet or https://example.com or https://my-site.<sub>.workers.dev
+- Host: Cloudflare Workers or Cloudflare Pages or Netlify or Webflow or ...
 - Domain: example.com, DNS at GoDaddy (moving to Cloudflare, nameservers changed 2026-11-02 14:00)
 - Cloudflare account: yes, Wrangler logged in (device login)
-- GitHub: yes, repo owner/my-site | no
+- GitHub: yes, repo owner/my-site or no
 - Terminal: yes
 
 ## Lessons
